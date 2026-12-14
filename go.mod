@@ -1,6 +1,8 @@
 module github.com/mastmq/mast
 
-go 1.27
+go 1.27.0
+
+toolchain go1.27.5
 
 require (
 	github.com/carlmjohnson/versioninfo v0.22.5
